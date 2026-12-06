@@ -569,8 +569,8 @@ class _TracingScreenState extends State<TracingScreen> {
           ConfettiWidget(
             confettiController: _confettiController,
             blastDirection: -3.14 / 2,
-            maxBlastSpeed: 10,
-            minBlastSpeed: 5,
+            maxBlastForce: 10,
+            minBlastForce: 5,
             emissionFrequency: 0.05,
             numberOfParticles: 30,
             gravity: 0.2,
